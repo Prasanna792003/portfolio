@@ -121,7 +121,8 @@ function Newsletter() {
         <span className="ml-3">Stay updated</span>
       </h2>
       <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
-        Get notified when I publish new articles, launch projects, or share insights about web development.
+        Get notified when I publish new articles, launch projects, or share
+        insights about web development.
       </p>
       <div className="mt-6 flex">
         <input
@@ -207,8 +208,18 @@ function Resume() {
       <ol className="mt-6 space-y-4">
         <li className="flex gap-4">
           <div className="relative mt-1 flex h-10 w-10 flex-none items-center justify-center rounded-full shadow-md shadow-zinc-800/5 ring-1 ring-zinc-900/5 dark:border dark:border-zinc-700/50 dark:bg-zinc-800 dark:ring-0">
-            <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            <svg
+              className="h-7 w-7"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
+              />
             </svg>
           </div>
           <dl className="flex flex-auto flex-wrap gap-x-2">
@@ -222,7 +233,8 @@ function Resume() {
             </dd>
             <dt className="sr-only">Date</dt>
             <dd className="ml-auto text-xs text-zinc-400 dark:text-zinc-500">
-              <time>2020</time> <span aria-hidden="true">—</span> <time>2024</time>
+              <time>2020</time> <span aria-hidden="true">—</span>{' '}
+              <time>2024</time>
             </dd>
           </dl>
         </li>
@@ -273,10 +285,12 @@ export default async function Home() {
             Computer Science Graduate & Full-Stack Developer
           </h1>
           <p className="mt-6 text-base text-zinc-600 dark:text-zinc-400">
-            I'm Prasanna Venkatesh, a recent Computer Science graduate passionate about
-            building modern web applications. I specialize in React, JavaScript, and Python,
-            with a strong foundation in Data Structures and Algorithms. Currently exploring
-            full-stack development and seeking opportunities to create impactful digital solutions.
+            I&apos;m Prasanna Venkatesh, a recent Computer Science graduate
+            passionate about building modern web applications. I specialize in
+            React, JavaScript, and Python, with a strong foundation in Data
+            Structures and Algorithms. Currently exploring full-stack
+            development and seeking opportunities to create impactful digital
+            solutions.
           </p>
           <div className="mt-6 flex gap-6">
             <SocialLink href="#" aria-label="Follow on X" icon={XIcon} />

@@ -50,7 +50,7 @@ function MailIcon(props: React.ComponentPropsWithoutRef<'svg'>) {
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'I'm Prasanna Venkatesh, a Computer Science graduate passionate about web development and building innovative solutions.',
+    "I'm Prasanna Venkatesh, a Computer Science graduate passionate about web development and building innovative solutions.",
 }
 
 export default function About() {
@@ -69,32 +69,43 @@ export default function About() {
         </div>
         <div className="lg:order-first lg:row-span-2">
           <h1 className="text-4xl font-bold tracking-tight text-zinc-800 sm:text-5xl dark:text-zinc-100">
-            I'm Prasanna Venkatesh, a Computer Science graduate ready to make an impact in tech.
+            I&apos;m Prasanna Venkatesh, a Computer Science graduate ready to
+            make an impact in tech.
           </h1>
           <div className="mt-6 space-y-7 text-base text-zinc-600 dark:text-zinc-400">
             <p>
-              My journey into technology started with curiosity and has evolved into a passion for creating 
-              innovative web solutions. As a recent Computer Science graduate, I've built a strong foundation 
-              in programming fundamentals, data structures, and algorithms that I apply to every project I build.
+              My journey into technology started with curiosity and has evolved
+              into a passion for creating innovative web solutions. As a recent
+              Computer Science graduate, I&apos;ve built a strong foundation in
+              programming fundamentals, data structures, and algorithms that I
+              apply to every project I build.
             </p>
             <p>
-              I specialize in modern web development, with expertise in <strong>React.js</strong>, <strong>JavaScript</strong>, 
-              <strong>HTML</strong>, and <strong>CSS</strong>. I love bringing designs to life and creating intuitive 
-              user experiences. Beyond frontend development, I'm proficient in <strong>Python</strong> and have a 
-              solid understanding of backend technologies and databases.
+              I specialize in modern web development, with expertise in{' '}
+              <strong>React.js</strong>, <strong>JavaScript</strong>,
+              <strong>HTML</strong>, and <strong>CSS</strong>. I love bringing
+              designs to life and creating intuitive user experiences. Beyond
+              frontend development, I&apos;m proficient in{' '}
+              <strong>Python</strong> and have a solid understanding of backend
+              technologies and databases.
             </p>
             <p>
-              During my academic journey, I developed a deep appreciation for problem-solving through 
-              <strong> Data Structures and Algorithms</strong>. This foundation helps me write efficient, 
-              scalable code and approach complex challenges with analytical thinking. I regularly practice 
-              on coding platforms to sharpen my skills and stay updated with best practices.
+              During my academic journey, I developed a deep appreciation for
+              problem-solving through
+              <strong> Data Structures and Algorithms</strong>. This foundation
+              helps me write efficient, scalable code and approach complex
+              challenges with analytical thinking. I regularly practice on
+              coding platforms to sharpen my skills and stay updated with best
+              practices.
             </p>
             <p>
-              Currently, I'm focused on building real-world projects that showcase my skills and solve 
-              practical problems. I recently developed a full-featured e-commerce platform using React, 
-              demonstrating my ability to create complete, production-ready applications. I'm actively 
-              seeking opportunities where I can contribute to meaningful projects and continue growing 
-              as a developer.
+              Currently, I&apos;m focused on building real-world projects that
+              showcase my skills and solve practical problems. I recently
+              developed a full-featured e-commerce platform using React,
+              demonstrating my ability to create complete, production-ready
+              applications. I&apos;m actively seeking opportunities where I can
+              contribute to meaningful projects and continue growing as a
+              developer.
             </p>
           </div>
         </div>

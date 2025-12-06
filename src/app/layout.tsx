@@ -13,11 +13,6 @@ export const metadata: Metadata = {
   },
   description:
     "I'm Prasanna Venkatesh, a recent Computer Science graduate passionate about building modern web applications. I specialize in React, JavaScript, and Python, with a strong foundation in Data Structures and Algorithms.",
-  alternates: {
-    types: {
-      'application/rss+xml': `${process.env.NEXT_PUBLIC_SITE_URL}/feed.xml`,
-    },
-  },
 }
 
 export default function RootLayout({

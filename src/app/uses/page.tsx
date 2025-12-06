@@ -36,7 +36,8 @@ function Tool({
 
 export const metadata = {
   title: 'Uses',
-  description: 'Development tools, software, and resources I use daily to build web applications and write code.',
+  description:
+    'Development tools, software, and resources I use daily to build web applications and write code.',
 }
 
 export default function Uses() {
@@ -76,8 +77,8 @@ export default function Uses() {
           </Tool>
           <Tool title="JavaScript/TypeScript">
             The language of the web. From vanilla JavaScript fundamentals to
-            modern ES6+ features, it's the foundation of everything I build on
-            the frontend.
+            modern ES6+ features, it&apos;s the foundation of everything I build
+            on the frontend.
           </Tool>
           <Tool title="HTML & CSS">
             The building blocks of the web. I focus on semantic HTML and modern
@@ -91,8 +92,8 @@ export default function Uses() {
         </ToolsSection>
         <ToolsSection title="Deployment & Hosting">
           <Tool title="Vercel">
-            Deployment made simple. Push to GitHub, and Vercel handles the rest —
-            automatic builds, instant previews, and global CDN. Used it for my
+            Deployment made simple. Push to GitHub, and Vercel handles the rest
+            — automatic builds, instant previews, and global CDN. Used it for my
             e-commerce project with zero configuration hassle.
           </Tool>
           <Tool title="Netlify">
@@ -112,8 +113,9 @@ export default function Uses() {
             stop.
           </Tool>
           <Tool title="Stack Overflow">
-            The developer's best friend. Reading through questions and answers
-            has taught me countless debugging techniques and best practices.
+            The developer&apos;s best friend. Reading through questions and
+            answers has taught me countless debugging techniques and best
+            practices.
           </Tool>
         </ToolsSection>
       </div>
