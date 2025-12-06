@@ -1,0 +1,114 @@
+import { ArticleLayout } from '@/components/ArticleLayout'
+
+export const article = {
+  author: 'Prasanna Venkatesh',
+  date: '2024-03-15',
+  title: 'Building My First E-Commerce Platform with React',
+  description:
+    'My journey from learning React basics to deploying a full-featured e-commerce website. Here\'s what I learned about component architecture, state management, and creating intuitive user experiences.',
+}
+
+export const metadata = {
+  title: article.title,
+  description: article.description,
+}
+
+export default (props) => <ArticleLayout article={article} {...props} />
+
+When I decided to build my first major project after graduating, I knew it had to be something practical and showcase-worthy. An e-commerce platform seemed like the perfect challenge — it would require everything I'd learned about React, state management, and modern web development.
+
+The goal was simple: create a fully functional online store where users could browse products, manage a shopping cart, and enjoy a smooth, responsive experience across all devices.
+
+```jsx
+import { useState } from 'react'
+
+export function ProductCard({ product }) {
+  const [isInCart, setIsInCart] = useState(false)
+  
+  const handleAddToCart = () => {
+    // Add product to cart logic
+    setIsInCart(true)
+  }
+  
+  return (
+    <div className="product-card">
+      <img src={product.image} alt={product.name} />
+      <h3>{product.name}</h3>
+      <p className="price">${product.price}</p>
+      <button 
+        onClick={handleAddToCart}
+        disabled={isInCart}
+      >
+        {isInCart ? 'In Cart' : 'Add to Cart'}
+      </button>
+    </div>
+  )
+}
+```
+
+This project taught me the importance of component composition and proper state management. Every feature, from the shopping cart to product filtering, required careful planning and clean code architecture.
+
+## The Challenge of State Management
+
+One of the biggest challenges was managing the shopping cart state across different components. I needed the cart to be accessible from anywhere in the app while maintaining performance and avoiding unnecessary re-renders.
+
+Initially, I tried prop drilling, but quickly realized it wasn't scalable. I explored different solutions and eventually implemented a Context API pattern that worked beautifully:
+
+```jsx
+import { createContext, useContext, useReducer } from 'react'
+
+const CartContext = createContext()
+
+function cartReducer(state, action) {
+  switch (action.type) {
+    case 'ADD_ITEM':
+      return {
+        ...state,
+        items: [...state.items, action.payload]
+      }
+    case 'REMOVE_ITEM':
+      return {
+        ...state,
+        items: state.items.filter(item => item.id !== action.payload)
+      }
+    default:
+      return state
+  }
+}
+
+export function CartProvider({ children }) {
+  const [cart, dispatch] = useReducer(cartReducer, { items: [] })
+  
+  return (
+    <CartContext.Provider value={{ cart, dispatch }}>
+      {children}
+    </CartContext.Provider>
+  )
+}
+```
+
+This approach gave me centralized state management without the overhead of external libraries. It was a great learning experience in understanding React's built-in solutions.
+
+## Key Takeaways and Lessons Learned
+
+Building this e-commerce platform taught me invaluable lessons that will shape how I approach future projects:
+
+1. **Component reusability is crucial** - Breaking down the UI into small, reusable components saved countless hours
+2. **State management requires planning** - Think about data flow before diving into code
+3. **Responsive design isn't optional** - Mobile-first approach ensures better user experience
+4. **Performance matters** - Lazy loading and code splitting make a real difference
+5. **User experience is everything** - Small details like loading states and error handling matter
+
+The deployment process using Vercel was surprisingly smooth. The platform handles builds automatically and provides instant previews for every change. It's amazing how modern tooling has simplified the deployment workflow.
+
+## What's Next
+
+This project is live at [ecommerce-website-flame-six-48.vercel.app](https://ecommerce-website-flame-six-48.vercel.app/), and I'm continuously improving it based on feedback. Future enhancements include:
+
+- Adding payment integration
+- Implementing user authentication
+- Building an admin dashboard
+- Adding product reviews and ratings
+- Optimizing for better SEO
+
+Working on this project reinforced my passion for web development and showed me that I'm ready to tackle real-world challenges. Each feature I implemented, each bug I fixed, and each user interaction I refined brought me closer to becoming the developer I aspire to be.

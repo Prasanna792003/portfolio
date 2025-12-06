@@ -1,0 +1,112 @@
+import { ArticleLayout } from '@/components/ArticleLayout'
+
+export const article = {
+  author: 'Prasanna Venkatesh',
+  date: '2024-01-20',
+  title: 'Why Data Structures and Algorithms Matter: A Practical Perspective',
+  description:
+    'Understanding DSA isn\'t just about passing coding interviews. It\'s about developing problem-solving skills and writing efficient code. Here\'s how studying algorithms transformed the way I approach programming challenges.',
+}
+
+export const metadata = {
+  title: article.title,
+  description: article.description,
+}
+
+export default (props) => <ArticleLayout article={article} {...props} />
+
+When I started my Computer Science degree, data structures and algorithms seemed like abstract concepts disconnected from real-world programming. But as I progressed through my studies and started building actual projects, I realized that DSA knowledge directly impacts code quality, performance, and problem-solving ability.
+
+Understanding the right data structure for the job can make the difference between code that runs in milliseconds versus code that takes minutes. Here's a simple example that demonstrates this:
+
+```python
+# Inefficient approach - O(n) lookup time
+def find_user_slow(users_list, user_id):
+    for user in users_list:
+        if user['id'] == user_id:
+            return user
+    return None
+
+# Efficient approach - O(1) lookup time
+def find_user_fast(users_dict, user_id):
+    return users_dict.get(user_id)
+
+# The difference is massive with large datasets
+users_list = [{'id': i, 'name': f'User{i}'} for i in range(100000)]
+users_dict = {user['id']: user for user in users_list}
+
+# Finding user 99999:
+# List approach: ~100,000 iterations
+# Dict approach: 1 hash lookup
+```
+
+This realization changed how I approach every programming problem — I now think about time and space complexity from the start.
+
+## Algorithms That Changed My Thinking
+
+Certain algorithms opened my eyes to elegant problem-solving patterns. Binary search, for instance, taught me the power of the "divide and conquer" approach:
+
+```python
+def binary_search(arr, target):
+    """
+    Search for target in sorted array
+    Time complexity: O(log n) - much better than O(n) linear search
+    """
+    left, right = 0, len(arr) - 1
+    
+    while left <= right:
+        mid = (left + right) // 2
+        
+        if arr[mid] == target:
+            return mid
+        elif arr[mid] < target:
+            left = mid + 1
+        else:
+            right = mid - 1
+    
+    return -1
+
+# Example usage
+numbers = [1, 3, 5, 7, 9, 11, 13, 15, 17, 19]
+index = binary_search(numbers, 13)  # Returns 6
+```
+
+This simple algorithm demonstrates how thinking differently about a problem can dramatically improve efficiency. Instead of checking every element, we eliminate half the remaining possibilities with each comparison.
+
+Similarly, learning about dynamic programming taught me to break complex problems into smaller, reusable subproblems — a skill that transfers directly to software architecture and component design.
+
+## Real-World Applications in My Projects
+
+When building my e-commerce platform, I applied several DSA concepts:
+
+**Hash Maps for Cart Management**: Using a hash map (JavaScript object) to store cart items by product ID gave me O(1) access time for adding, removing, and updating quantities.
+
+**Array Methods for Filtering**: Understanding how filter, map, and reduce work under the hood helped me write cleaner, more efficient code for product searches and calculations.
+
+```javascript
+// Efficiently calculate cart total and apply discounts
+const cartTotal = cartItems
+  .map(item => item.price * item.quantity)
+  .reduce((sum, itemTotal) => sum + itemTotal, 0)
+
+// Filter products by category with O(n) complexity
+const filteredProducts = products.filter(
+  product => product.category === selectedCategory
+)
+```
+
+**Sorting Algorithms**: Implemented custom sort functions to allow users to sort products by price, rating, or name.
+
+## The Continuous Learning Journey
+
+My approach to mastering DSA includes:
+
+1. **Daily practice** - Solving problems on LeetCode and HackerRank
+2. **Understanding, not memorizing** - Focus on why an algorithm works, not just how
+3. **Implementation practice** - Code algorithms from scratch in Python and JavaScript
+4. **Pattern recognition** - Identify common patterns like two pointers, sliding window, etc.
+5. **Real-world application** - Apply DSA knowledge to actual projects
+
+The beauty of data structures and algorithms is that they're language-agnostic. Whether I'm writing Python, JavaScript, or learning a new language, these fundamental concepts remain the same. They're the foundation that makes me a better developer, regardless of the tech stack.
+
+Understanding DSA has given me confidence in technical interviews and, more importantly, the ability to write code that scales. It's an investment that pays dividends every single day.
